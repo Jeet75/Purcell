@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <StartupObject>MissingNumberFinderApp</StartupObject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Common\Common.csproj" />
+    <ProjectReference Include="..\ImplementationMissingNumberFinder\ImplementationMissingNumberFinder.csproj" />
+    <ProjectReference Include="..\InterfaceMissingNumberFinder\InterfaceMissingNumberFinder.csproj" />
+  </ItemGroup>
+
+</Project>
